@@ -31,7 +31,9 @@ The *Arduino UNO R3* is one of the most iconic and widely used microcontroller b
 
 ## 🧩 Pinout
 
-![Arduino UNO R3 Pinout](https://github.com/DevaharshaM/ArduinoProjects/blob/inception/ArduinoUno.png?raw=true)
+<p align="center">
+  <img src="https://github.com/DevaharshaM/ArduinoProjects/blob/inception/ArduinoUno.png?raw=true" alt="Arduino UNO R3 Pinout">
+</p>
 
 *Pinout for reference: includes digital, analog, power, and communication pins.*
 
